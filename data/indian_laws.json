@@ -1,0 +1,435 @@
+[
+  {
+    "section": "27",
+    "act": "Indian Contract Act",
+    "text": "Every agreement by which anyone is restrained from exercising a lawful profession, trade or business of any kind, is to that extent void. Exception 1: Saving of agreement not to carry on business of which goodwill is sold.",
+    "keywords": ["restraint", "trade", "profession", "business", "void", "non-compete", "restriction", "employment"]
+  },
+  {
+    "section": "10",
+    "act": "Indian Contract Act",
+    "text": "All agreements are contracts if they are made by the free consent of parties competent to contract, for a lawful consideration and with a lawful object, and are not hereby expressly declared to be void.",
+    "keywords": ["agreement", "contract", "consent", "consideration", "lawful object", "validity"]
+  },
+  {
+    "section": "11",
+    "act": "Indian Contract Act",
+    "text": "Every person is competent to contract who is of the age of majority according to the law to which he is subject, and who is of sound mind and is not disqualified from contracting by any law to which he is subject.",
+    "keywords": ["competence", "majority", "sound mind", "capacity", "contract"]
+  },
+  {
+    "section": "23",
+    "act": "Indian Contract Act",
+    "text": "The consideration or object of an agreement is lawful, unless it is forbidden by law; or is of such a nature that, if permitted, it would defeat the provisions of any law; or is fraudulent; or involves or implies, injury to the person or property of another; or the Court regards it as immoral, or opposed to public policy.",
+    "keywords": ["lawful consideration", "object", "public policy", "immoral", "fraudulent"]
+  },
+  {
+    "section": "73",
+    "act": "Indian Contract Act",
+    "text": "When a contract has been broken, the party who suffers by such breach is entitled to receive, from the party who has broken the contract, compensation for any loss or damage caused to him thereby, which naturally arose in the usual course of things from such breach, or which the parties knew, when they made the contract, to be likely to result from the breach of it.",
+    "keywords": ["damages", "compensation", "breach", "loss", "contract"]
+  },
+  {
+    "section": "74",
+    "act": "Indian Contract Act",
+    "text": "When a contract has been broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the contract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, whether or not actual damage or loss is proved to have been caused thereby, to receive from the party who has broken the contract reasonable compensation not exceeding the amount so named or, as the case may be, the penalty stipulated for.",
+    "keywords": ["breach", "penalty", "liquidated damages", "compensation"]
+  },
+  {
+    "section": "124",
+    "act": "Indian Contract Act",
+    "text": "A contract by which one party promises to save the other from loss caused to him by the conduct of the promisor himself, or by the conduct of any other person, is called a 'contract of indemnity'.",
+    "keywords": ["indemnity", "loss", "promise", "contract", "liability"]
+  },
+  {
+    "section": "166",
+    "act": "Companies Act, 2013",
+    "text": "A director of a company shall act in good faith in order to promote the objects of the company for the benefit of its members as a whole, and in the best interests of the company, its employees, the shareholders, the community and for the protection of environment.",
+    "keywords": ["director", "duties", "good faith", "company", "shareholders"]
+  },
+  {
+    "section": "179",
+    "act": "Companies Act, 2013",
+    "text": "The Board of Directors of a company shall be entitled to exercise all such powers, and to do all such acts and things, as the company is authorised to exercise and do.",
+    "keywords": ["board", "directors", "powers", "authority", "company"]
+  },
+  {
+    "section": "7",
+    "act": "Arbitration and Conciliation Act, 1996",
+    "text": "An arbitration agreement is an agreement by the parties to submit to arbitration all or certain disputes which have arisen or which may arise between them in respect of a defined legal relationship, whether contractual or not.",
+    "keywords": ["arbitration", "agreement", "disputes", "legal relationship", "contract"]
+  },
+  {
+    "section": "34",
+    "act": "Arbitration and Conciliation Act, 1996",
+    "text": "An arbitral award may be set aside by the Court only if the party making the application furnishes proof that a party was under some incapacity, or the arbitration agreement is not valid under the law, or the party making the application was not given proper notice, or the award deals with a dispute not contemplated by or not falling within the terms of the submission to arbitration.",
+    "keywords": ["arbitral award", "set aside", "court", "incapacity", "notice"]
+  },
+  {
+    "section": "43",
+    "act": "Information Technology Act, 2000",
+    "text": "Any person who damages or causes to be damaged any computer, computer system, or computer network shall be liable to pay damages by way of compensation to the person so affected.",
+    "keywords": ["computer", "damage", "compensation", "liability", "IT"]
+  },
+  {
+    "section": "72",
+    "act": "Information Technology Act, 2000",
+    "text": "Any person who, in pursuance of any of the powers conferred under this Act, rules or regulations made thereunder, has secured access to any electronic record, book, register, correspondence, information, document or other material without the consent of the person concerned discloses such electronic record, book, register, correspondence, information, document or other material to any other person shall be punished with imprisonment for a term which may extend to two years, or with fine which may extend to one lakh rupees, or with both.",
+    "keywords": ["confidentiality", "privacy", "disclosure", "electronic record", "consent"]
+  },
+  {
+    "section": "65B",
+    "act": "Indian Evidence Act, 1872",
+    "text": "Any information contained in an electronic record which is printed on a paper, stored, recorded or copied in optical or magnetic media produced by a computer shall be deemed to be also a document, if the conditions mentioned in this section are satisfied in relation to the information and computer in question.",
+    "keywords": ["electronic evidence", "admissibility", "document", "computer", "record"]
+  },
+  {
+    "section": "23",
+    "act": "Indian Contract Act",
+    "text": "The consideration or object of an agreement is lawful, unless it is forbidden by law; or is of such a nature that, if permitted, it would defeat the provisions of any law; or is fraudulent; or involves or implies injury to the person or property of another or; the Court regards it as immoral, or opposed to public policy. In each of these cases, the consideration or object of an agreement is said to be unlawful. Every agreement of which the object or consideration is unlawful is void.",
+    "keywords": ["unlawful", "consideration", "object", "void", "public policy", "immoral"]
+  },
+  {
+    "section": "126",
+    "act": "Indian Contract Act",
+    "text": "A 'contract of guarantee' is a contract to perform the promise, or discharge the liability, of a third person in case of his default. The person who gives the guarantee is called the 'surety'; the person in respect of whose default the guarantee is given is called the 'principal debtor', and the person to whom the guarantee is given is called the 'creditor'. A guarantee may be either oral or written.",
+    "keywords": ["guarantee", "surety", "principal debtor", "creditor", "default"]
+  },
+  {
+    "section": "3",
+    "act": "Information Technology Act",
+    "text": "Subject to the provisions of this section, any subscriber may authenticate an electronic record by affixing his digital signature. The authentication of the electronic record shall be effected by the use of asymmetric crypto system and hash function which envelop and transform the initial electronic record into another electronic record.",
+    "keywords": ["digital signature", "electronic record", "authentication", "crypto system"]
+  },
+  {
+    "section": "43A",
+    "act": "Information Technology Act",
+    "text": "Where a body corporate, possessing, dealing or handling any sensitive personal data or information in a computer resource which it owns, controls or operates, is negligent in implementing and maintaining reasonable security practices and procedures and thereby causes wrongful loss or wrongful gain to any person, such body corporate shall be liable to pay damages by way of compensation to the person so affected.",
+    "keywords": ["data protection", "sensitive personal data", "security practices", "compensation"]
+  },
+  {
+    "section": "1",
+    "act": "Indian Penal Code",
+    "text": "This Act shall be called the Indian Penal Code, and shall extend to the whole of India except the State of Jammu and Kashmir.",
+    "keywords": ["ipc", "extent", "application"]
+  },
+  {
+    "section": "2",
+    "act": "Indian Penal Code",
+    "text": "Every person shall be liable to punishment under this Code for every act or omission contrary to the provisions thereof, of which he shall be guilty within India.",
+    "keywords": ["liability", "punishment", "jurisdiction"]
+  },
+  {
+    "section": "3",
+    "act": "Indian Penal Code",
+    "text": "Any person liable, by any Indian law, to be tried for an offence committed beyond India shall be dealt with according to the provisions of this Code for any act committed beyond India.",
+    "keywords": ["extraterritorial", "offence", "trial"]
+  },
+  {
+    "section": "4",
+    "act": "Indian Penal Code",
+    "text": "This Code shall apply to any offence committed by any citizen of India in any place without and beyond India.",
+    "keywords": ["extraterritorial", "citizen", "jurisdiction"]
+  },
+  {
+    "section": "5",
+    "act": "Indian Penal Code",
+    "text": "Nothing in this Act shall affect the provisions of any Act for punishing mutiny and desertion of officers, soldiers, sailors, or airmen in the service of the Government of India.",
+    "keywords": ["military", "mutiny", "desertion"]
+  },
+  {
+    "section": "6",
+    "act": "Indian Penal Code",
+    "text": "Every definition of an offence in this Code shall be understood subject to the exceptions contained in the same Chapter.",
+    "keywords": ["definition", "exceptions", "interpretation"]
+  },
+  {
+    "section": "7",
+    "act": "Indian Penal Code",
+    "text": "Every expression explained in any part of this Code shall be used in every part of this Code in conformity with the explanation.",
+    "keywords": ["explanation", "definition", "interpretation"]
+  },
+  {
+    "section": "8",
+    "act": "Indian Penal Code",
+    "text": "The pronoun ‘he’ and its derivatives are used of any person, whether male or female.",
+    "keywords": ["gender", "pronoun", "interpretation"]
+  },
+  {
+    "section": "9",
+    "act": "Indian Penal Code",
+    "text": "Unless the contrary appears from the context, words importing the singular number include the plural, and words importing the plural number include the singular.",
+    "keywords": ["plural", "singular", "interpretation"]
+  },
+  {
+    "section": "10",
+    "act": "Indian Penal Code",
+    "text": "The word ‘man’ denotes a male human being of any age; the word ‘woman’ denotes a female human being of any age.",
+    "keywords": ["definition", "man", "woman"]
+  },
+  {
+    "section": "11",
+    "act": "Indian Penal Code",
+    "text": "The word ‘person’ includes any Company or Association or body of persons, whether incorporated or not.",
+    "keywords": ["person", "company", "association"]
+  },
+  {
+    "section": "12",
+    "act": "Indian Penal Code",
+    "text": "The word ‘public’ includes any class of the public or any community.",
+    "keywords": ["public", "definition", "community"]
+  },
+  {
+    "section": "13",
+    "act": "Indian Penal Code",
+    "text": "The word ‘Queen’ or ‘Crown’ shall mean the Government of India.",
+    "keywords": ["government", "crown", "authority"]
+  },
+  {
+    "section": "14",
+    "act": "Indian Penal Code",
+    "text": "The word ‘servant of the Government’ denotes any officer or servant continued, appointed or employed in India by or under the authority of Government.",
+    "keywords": ["government", "servant", "officer"]
+  },
+  {
+    "section": "15",
+    "act": "Indian Penal Code",
+    "text": "The word ‘Court of Justice’ denotes a Judge who is empowered by law to act judicially.",
+    "keywords": ["court", "judge", "justice"]
+  },
+  {
+    "section": "16",
+    "act": "Indian Penal Code",
+    "text": "The word ‘Government’ denotes the Central Government or the Government of a State.",
+    "keywords": ["government", "central", "state"]
+  },
+  {
+    "section": "17",
+    "act": "Indian Penal Code",
+    "text": "The word ‘India’ means the territory of India excluding the State of Jammu and Kashmir.",
+    "keywords": ["india", "territory", "jurisdiction"]
+  },
+  {
+    "section": "18",
+    "act": "Indian Penal Code",
+    "text": "The word ‘offence’ denotes a thing made punishable by this Code.",
+    "keywords": ["offence", "punishable", "definition"]
+  },
+  {
+    "section": "19",
+    "act": "Indian Penal Code",
+    "text": "The word ‘Judge’ denotes not only every person who is officially designated as a Judge, but also every person who is empowered by law to give judgment in any legal proceeding.",
+    "keywords": ["judge", "legal", "proceeding"]
+  },
+  {
+    "section": "20",
+    "act": "Indian Penal Code",
+    "text": "The word ‘Court of Justice’ includes a Civil Court, Criminal Court, or other tribunal empowered to act judicially.",
+    "keywords": ["court", "civil", "criminal"]
+  },
+  {
+    "section": "21",
+    "act": "Indian Penal Code",
+    "text": "The words ‘Public Servant’ denote a person falling under any of the descriptions hereinafter following.",
+    "keywords": ["public servant", "definition", "officer"]
+  },
+  {
+    "section": "22",
+    "act": "Indian Penal Code",
+    "text": "The word ‘Movable Property’ includes corporeal property of every description, except land and things attached to the earth or permanently fastened to anything attached to the earth.",
+    "keywords": ["movable property", "corporeal", "land"]
+  },
+  {
+    "section": "23",
+    "act": "Indian Penal Code",
+    "text": "The word ‘Wrongful gain’ means gain by unlawful means of property to which the person gaining is not legally entitled.",
+    "keywords": ["wrongful gain", "unlawful", "property"]
+  },
+  {
+    "section": "24",
+    "act": "Indian Penal Code",
+    "text": "Dishonestly—Whoever does anything with the intention of causing wrongful gain to one person or wrongful loss to another person, is said to do that thing ‘dishonestly’.",
+    "keywords": ["dishonesty", "wrongful gain", "wrongful loss"]
+  },
+  {
+    "section": "25",
+    "act": "Indian Penal Code",
+    "text": "Fraudulently—A person is said to do a thing fraudulently if he does that thing with intent to defraud but not otherwise.",
+    "keywords": ["fraud", "intent", "deception"]
+  },
+  {
+    "section": "Section 26",
+    "act": "Indian Contract Act, 1872",
+    "title": "Agreement in restraint of marriage void",
+    "text": "Every agreement in restraint of the marriage of any person, other than a minor, is void.",
+    "keywords": ["marriage", "void", "contract"]
+  },
+  {
+  "section": "27",
+  "act": "Indian Contract Act",
+  "text": "Every agreement by which anyone is restrained from exercising a lawful profession, trade or business of any kind, is to that extent void. Exception 1: Saving of agreement not to carry on business of which goodwill is sold.",
+  "keywords": ["restraint", "trade", "profession", "business", "void", "non-compete", "restriction", "competition", "employment restriction"]
+  },
+  {
+    "section": "Section 28",
+    "act": "Indian Contract Act, 1872",
+    "title": "Agreements in restraint of legal proceedings void",
+    "text": "Every agreement by which any party is restricted from enforcing his rights in legal proceedings is void, subject to arbitration provisions.",
+    "keywords": ["legal proceedings", "arbitration", "void"]
+  },
+  {
+    "section": "Section 29",
+    "act": "Indian Contract Act, 1872",
+    "title": "Agreements void for uncertainty",
+    "text": "Agreements, the meaning of which is not certain or capable of being made certain, are void.",
+    "keywords": ["uncertainty", "void", "contract"]
+  },
+  {
+    "section": "Section 30",
+    "act": "Indian Contract Act, 1872",
+    "title": "Agreements by way of wager void",
+    "text": "Agreements made by way of wager are void. Exception: contribution to horse racing prizes.",
+    "keywords": ["wager", "gambling", "void"]
+  },
+  {
+    "section": "Section 31",
+    "act": "Indian Contract Act, 1872",
+    "title": "Contingent contract defined",
+    "text": "A contingent contract is a contract to do or not do something if some event, collateral to such contract, does or does not happen.",
+    "keywords": ["contingent", "contract", "event"]
+  },
+  {
+    "section": "Section 32",
+    "act": "Indian Contract Act, 1872",
+    "title": "Enforcement of contracts contingent on an event happening",
+    "text": "Contingent contracts to do or not do something if an uncertain future event happens cannot be enforced until the event has happened.",
+    "keywords": ["contingent", "event", "enforceability"]
+  },
+  {
+    "section": "Section 33",
+    "act": "Indian Contract Act, 1872",
+    "title": "Enforcement contingent on event not happening",
+    "text": "Contingent contracts to do or not do something if an event does not happen can be enforced when the event becomes impossible.",
+    "keywords": ["contingent", "impossible", "contract"]
+  },
+  {
+    "section": "Section 34",
+    "act": "Indian Contract Act, 1872",
+    "title": "Event to be deemed impossible if its happening is contingent on another’s conduct",
+    "text": "If a future event is dependent on the conduct of a person, it is deemed impossible when that person prevents it from happening.",
+    "keywords": ["contingent", "impossibility", "conduct"]
+  },
+  {
+    "section": "Section 35",
+    "act": "Indian Contract Act, 1872",
+    "title": "Contracts contingent on happening within fixed time",
+    "text": "A contingent contract dependent on an event happening within a fixed time becomes void if the event does not happen or becomes impossible.",
+    "keywords": ["contingent", "time", "contract"]
+  },
+  {
+    "section": "Section 36",
+    "act": "Indian Contract Act, 1872",
+    "title": "Agreements contingent on impossible events void",
+    "text": "Contingent agreements to do or not do anything if an impossible event happens are void, whether known or not.",
+    "keywords": ["contingent", "impossible", "void"]
+  },
+  {
+    "section": "Section 37",
+    "act": "Indian Contract Act, 1872",
+    "title": "Obligation of parties to contracts",
+    "text": "The parties must either perform, or offer to perform, their respective promises, unless excused under law.",
+    "keywords": ["obligations", "performance", "contract"]
+  },
+  {
+    "section": "Section 38",
+    "act": "Indian Contract Act, 1872",
+    "title": "Effect of refusal of party to perform promise wholly",
+    "text": "If a party refuses to perform their promise wholly, the other may put an end to the contract unless he accepts partial performance.",
+    "keywords": ["refusal", "performance", "termination"]
+  },
+  {
+    "section": "Section 39",
+    "act": "Indian Contract Act, 1872",
+    "title": "Effect of refusal of party to perform promise",
+    "text": "When a party refuses to perform or disables himself from performing, the promisee may rescind the contract unless he accepts performance.",
+    "keywords": ["breach", "refusal", "rescission"]
+  },
+  {
+    "section": "Section 40",
+    "act": "Indian Contract Act, 1872",
+    "title": "Person by whom promise is to be performed",
+    "text": "If it appears from the nature of the case that it was the intention of the parties that a promise should be performed by the promisor himself, then it must be performed by him.",
+    "keywords": ["performance", "promisor", "delegation"]
+  },
+  {
+    "section": "Section 41",
+    "act": "Indian Contract Act, 1872",
+    "title": "Effect of accepting performance from third person",
+    "text": "When a promisee accepts performance from a third person, he cannot afterwards enforce it against the promisor.",
+    "keywords": ["third party", "performance", "contract"]
+  },
+  {
+    "section": "Section 42",
+    "act": "Indian Contract Act, 1872",
+    "title": "Devolution of joint liabilities",
+    "text": "When two or more persons make a joint promise, all such persons must fulfill the promise jointly unless a contrary intention appears.",
+    "keywords": ["joint liability", "promise", "contract"]
+  },
+  {
+    "section": "Section 43",
+    "act": "Indian Contract Act, 1872",
+    "title": "Any one of joint promisors may be compelled to perform",
+    "text": "When two or more persons make a joint promise, the promisee may compel any one or more of such persons to perform the whole of the promise.",
+    "keywords": ["joint promisors", "liability", "performance"]
+  },
+  {
+    "section": "Section 44",
+    "act": "Indian Contract Act, 1872",
+    "title": "Effect of release of one joint promisor",
+    "text": "When one joint promisor is released, others remain bound; the released one is not discharged as against co-promisors.",
+    "keywords": ["joint promisors", "release", "liability"]
+  },
+  {
+    "section": "Section 45",
+    "act": "Indian Contract Act, 1872",
+    "title": "Devolution of joint rights",
+    "text": "When a promise is made to two or more persons jointly, unless a contrary intention appears, the right to claim performance rests with them jointly.",
+    "keywords": ["joint rights", "performance", "promise"]
+  },
+  {
+    "section": "Section 46",
+    "act": "Indian Contract Act, 1872",
+    "title": "Time for performance of promise where no application is to be made",
+    "text": "When no time for performance is specified, the promisor must perform it within a reasonable time.",
+    "keywords": ["time", "performance", "reasonable"]
+  },
+  {
+    "section": "Section 47",
+    "act": "Indian Contract Act, 1872",
+    "title": "Time and place for performance",
+    "text": "Where a promise is to be performed without application by the promisee, it must be performed at the place and within the time specified.",
+    "keywords": ["time", "place", "performance"]
+  },
+  {
+    "section": "Section 48",
+    "act": "Indian Contract Act, 1872",
+    "title": "Application for performance",
+    "text": "When a promise is to be performed on application by the promisee, the application must be made at proper time and place.",
+    "keywords": ["application", "performance", "promise"]
+  },
+  {
+    "section": "Section 49",
+    "act": "Indian Contract Act, 1872",
+    "title": "Place for performance where no application is to be made",
+    "text": "If no place is fixed for the performance of a promise, it is the duty of the promisor to apply to the promisee to appoint a reasonable place.",
+    "keywords": ["place", "performance", "contract"]
+  },
+  {
+    "section": "Section 50",
+    "act": "Indian Contract Act, 1872",
+    "title": "Performance in manner or time prescribed by promisee",
+    "text": "The performance of any promise may be made in the manner, or at the time, prescribed or sanctioned by the promisee.",
+    "keywords": ["performance", "manner", "time"]
+  }
+
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Niranjan Shankar Golikari vs Century Spinning and Manufacturing",
+    "facts": "The employee signed a non-compete agreement restricting employment with competitors for 2 years after termination. The employee later joined a competitor.",
+    "holding": "The Supreme Court held that the restraint was reasonable and necessary to protect the employer's trade secrets and confidential information. This is a rare exception to the general rule against non-compete clauses in India.",
+    "keywords": ["employment", "non-compete", "trade secrets", "confidential information", "restraint", "competition"]
+  },
+  {
+    "title": "Percept D'Mark (India) Pvt. Ltd. vs Zaheer Khan",
+    "facts": "A famous cricketer entered into an agreement with a company for exclusive worldwide management of his advertising and endorsements. The agreement contained a restraint clause preventing him from negotiating with third parties.",
+    "holding": "The Supreme Court held that the restraint clause was void under Section 27 of the Indian Contract Act as it restrained the cricketer from exercising his lawful profession beyond the term of the contract.",
+    "keywords": ["restraint of trade", "endorsement", "post-termination restriction", "void", "profession"]
+  },
+  {
+    "title": "Gujarat Bottling Co. Ltd. vs Coca Cola Co.",
+    "facts": "A bottling company entered into a franchise agreement with Coca Cola with a negative covenant preventing dealing with competing products during the term of the agreement.",
+    "holding": "The Supreme Court held that a negative covenant operative during the period of contract was not in restraint of trade if it was reasonable and necessary to protect the interests of the parties.",
+    "keywords": ["negative covenant", "franchise", "during-term restriction", "reasonable", "competition"]
+  },
+  {
+    "title": "Superintendence Company of India vs Krishan Murgai",
+    "facts": "An employee signed a contract with a non-compete clause preventing him from working in the same business for 3 years after termination.",
+    "holding": "The Supreme Court held that the restriction was void under Section 27 of the Indian Contract Act as it was a restraint of trade beyond what was necessary to protect the employer's interests.",
+    "keywords": ["employment", "non-compete", "post-termination", "void", "restraint", "employment restriction"]
+  },
+  {
+    "title": "M/S Stellar International Art Foundation vs Rahul Anand",
+    "facts": "A confidentiality agreement was signed between parties for protection of confidential information related to art collections.",
+    "holding": "The Delhi High Court upheld the confidentiality clause as it was reasonable and necessary to protect legitimate business interests and did not amount to restraint of trade.",
+    "keywords": ["confidentiality", "trade secrets", "reasonable restriction", "business interests"]
+  },
+  {
+    "title": "Diljeet Titus vs Alfred A. Adebare",
+    "facts": "Associates of a law firm left and took confidential client information and files with them to start their own practice.",
+    "holding": "The Delhi High Court held that while Section 27 of the Contract Act invalidates non-compete agreements, it does not prevent protection of confidential information and trade secrets even after employment ends.",
+    "keywords": ["confidentiality", "law firm", "client information", "trade secrets", "post-employment"]
+  },
+  {
+    "title": "Wipro Limited vs Beckman Coulter International S.A",
+    "facts": "A distribution agreement contained a non-compete clause restricting the distributor from dealing with competing products for 2 years after termination.",
+    "holding": "The Supreme Court held that the restriction was reasonable to protect legitimate business interests and was not void under Section 27 as it was limited in time and scope.",
+    "keywords": ["distribution", "non-compete", "reasonable restriction", "business interests", "time limitation"]
+  },
+  {
+    "title": "Tulika Sinha vs Ratna Commercial Enterprises",
+    "facts": "An employment contract contained a clause preventing the employee from working with competitors for 3 years after termination.",
+    "holding": "The Delhi High Court held that the restriction was void under Section 27 of the Contract Act as it was unreasonable in duration and scope, and would prevent the employee from earning a livelihood.",
+    "keywords": ["employment", "non-compete", "livelihood", "unreasonable", "void"]
+  },
+  {
+    "title": "Babu Lal vs Hazari Lal Kishori Lal",
+    "facts": "A partnership deed contained a clause preventing partners from carrying on similar business after dissolution of the partnership.",
+    "holding": "The Supreme Court held that the restriction was void under Section 27 of the Contract Act as it was a restraint of trade without falling under any of the exceptions.",
+    "keywords": ["partnership", "restraint of trade", "dissolution", "void", "business restriction"]
+  },
+  {
+    "title": "Akshat Khemka vs Ernst & Young LLP",
+    "facts": "An employment agreement contained confidentiality and non-solicitation clauses preventing the employee from soliciting clients or employees after termination.",
+    "holding": "The court held that while non-compete clauses are generally void, reasonable non-solicitation clauses that protect legitimate business interests without preventing employment are valid.",
+    "keywords": ["non-solicitation", "confidentiality", "clients", "employees", "reasonable restriction"]
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "type": "Non-Compete",
+    "clause": "The Employee shall not, during the term of employment and for a period of 12 months thereafter, directly or indirectly engage in any business that competes with the Company within the territory of India.",
+    "keywords": ["non-compete", "duration", "territory", "competition", "restraint", "restriction", "employment restriction"]
+  },
+  {
+    "type": "Confidentiality",
+    "clause": "The Recipient shall maintain all Confidential Information in strict confidence and shall not disclose such Confidential Information to any third party without the prior written consent of the Disclosing Party. This obligation shall survive the termination of this Agreement for a period of 5 years.",
+    "keywords": ["confidentiality", "disclosure", "consent", "survival", "secrecy", "non-disclosure", "proprietary information"]
+  },
+  {
+    "type": "Termination",
+    "clause": "Either Party may terminate this Agreement by providing 30 days' prior written notice to the other Party. The Company may terminate this Agreement immediately in the event of a material breach by the Contractor.",
+    "keywords": ["termination", "notice period", "material breach", "cancellation", "end of contract", "cessation"]
+  },
+  {
+    "type": "Payment",
+    "clause": "The Client shall pay the Service Provider the agreed fees within 30 days of receipt of a valid invoice. Late payments shall attract interest at the rate of 18% per annum calculated from the due date until the date of actual payment.",
+    "keywords": ["payment", "due date", "interest", "invoice", "fees", "compensation", "remuneration"]
+  },
+  {
+    "type": "Intellectual Property",
+    "clause": "All intellectual property rights, including patents, trademarks, copyrights, and trade secrets, in any work product created by the Consultant pursuant to this Agreement shall be the sole and exclusive property of the Company. The Consultant hereby assigns all such rights to the Company.",
+    "keywords": ["intellectual property", "assignment", "work product", "ownership", "copyright", "patent", "trademark", "IP rights"]
+  },
+  {
+    "type": "Arbitration",
+    "clause": "Any dispute arising out of or in connection with this Agreement shall be resolved through arbitration in accordance with the Arbitration and Conciliation Act, 1996. The arbitration shall be conducted in [City], India, in the English language by a sole arbitrator appointed by mutual consent of the Parties.",
+    "keywords": ["dispute", "arbitration", "jurisdiction", "governing law", "dispute resolution", "mediation", "settlement"]
+  },
+  {
+    "type": "Notice Period",
+    "clause": "The Employee shall provide the Employer with at least 90 days' written notice prior to resignation. The Employer may, at its discretion, waive the notice period in whole or in part. During the notice period, the Employee shall continue to perform all duties diligently.",
+    "keywords": ["notice period", "resignation", "termination", "waiver", "employment", "transition"]
+  },
+  {
+    "type": "Indemnity",
+    "clause": "The Vendor shall indemnify, defend, and hold harmless the Company, its directors, officers, employees, and agents from and against any and all claims, damages, liabilities, costs, and expenses (including reasonable attorneys' fees) arising out of or related to the Vendor's breach of this Agreement or negligent acts or omissions.",
+    "keywords": ["indemnity", "indemnification", "liability", "claims", "damages", "defense", "hold harmless"]
+  },
+  {
+    "type": "Limitation of Liability",
+    "clause": "Notwithstanding anything to the contrary contained herein, neither Party shall be liable to the other for any indirect, incidental, consequential, special, or exemplary damages arising from this Agreement, even if that Party has been advised of the possibility of such damages. In no event shall either Party's total liability under this Agreement exceed the total amount paid by Client to Service Provider during the 12 months preceding the claim.",
+    "keywords": ["limitation of liability", "damages", "cap", "consequential damages", "indirect damages", "liability limit"]
+  },
+  {
+    "type": "Governing Law",
+    "clause": "This Agreement shall be governed by and construed in accordance with the laws of India. The courts of [City], India shall have exclusive jurisdiction over any disputes arising under or in connection with this Agreement.",
+    "keywords": ["governing law", "jurisdiction", "courts", "applicable law", "dispute resolution", "venue"]
+  },
+  {
+    "type": "Force Majeure",
+    "clause": "Neither Party shall be liable for any failure or delay in performance of its obligations under this Agreement to the extent such failure or delay is caused by events beyond its reasonable control, including but not limited to acts of God, natural disasters, war, terrorism, riots, fire, or government action.",
+    "keywords": ["force majeure", "act of god", "delay", "impossibility", "unforeseen circumstances", "beyond control"]
+  },
+  {
+    "type": "Assignment",
+    "clause": "Neither Party may assign or transfer any of its rights or obligations under this Agreement without the prior written consent of the other Party, which shall not be unreasonably withheld. Any attempted assignment in violation of this provision shall be null and void.",
+    "keywords": ["assignment", "transfer", "rights", "obligations", "consent", "prohibition"]
+  }
+]
